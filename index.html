@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HOME PAGE -->
+  <div class="app" id="home-page">
+    <div class="home">
+      <h1>Welcome to Food App 🍔</h1>
+      <p>Order your favorite food!</p>
+      <button class="btn" onclick="goToMenu()">View Menu</button>
+    </div>
+  </div>
+
+  <!-- MENU PAGE -->
+  <div class="app" id="menu-page" style="display:none;">
+    <div class="menu">
+      <div class="cards">
+        <div class="card">
+          <h3>Pizza</h3>
+          <p class="price">₹200</p>
+          <button class="btn" onclick="addToCart('Pizza')">Add to Cart</button>
+        </div>
+        <div class="card">
+          <h3>Burger</h3>
+          <p class="price">₹120</p>
+          <button class="btn" onclick="addToCart('Burger')">Add to Cart</button>
+        </div>
+        <div class="card">
+          <h3>Pasta</h3>
+          <p class="price">₹150</p>
+          <button class="btn" onclick="addToCart('Pasta')">Add to Cart</button>
+        </div>
+      </div>
+      <button class="btn-cart" onclick="goToCart()">Go to Cart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
